@@ -10,3 +10,5 @@ The manufacturing Gerber files can be found in the relevant folders and were exp
 Renderings of the PCBs
 <img width="1278" height="1056" alt="image" src="https://github.com/user-attachments/assets/3965cf9f-205f-4704-b5be-ed32c1dd1db0" />
 <img width="2125" height="1113" alt="image" src="https://github.com/user-attachments/assets/489f530f-8d18-48c4-9cef-f5929398834a" />
+<img width="1853" height="1122" alt="image" src="https://github.com/user-attachments/assets/a3418611-6ea5-40e4-a763-a14c010296fb" />
+
